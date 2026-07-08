@@ -1,4 +1,4 @@
-# ChaiSpot ☕
+# ChaiSpot 
 ChaiSpot is a simple web application that helps users discover nearby chai shops, leave reviews, earn reward points, and get directions using Google Maps.
 ## Features
 - User authentication
